@@ -1,0 +1,29 @@
+# OS
+.DS_Store
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+
+# Editor / IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# Logs
+*.log
+
+# 環境変数（将来 Supabase 等の API キー導入時に備える）
+.env
+.env.local
+.env.*.local
+
+# Node.js（将来ビルドツールを導入した場合に備える）
+node_modules/
+dist/
+build/
+.cache/
+
+# Misc
+*.bak
